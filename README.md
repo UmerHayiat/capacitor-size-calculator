@@ -2,7 +2,7 @@
 
 Worked examples for sizing capacitors: power-factor correction (kVAR) and motor-run capacitors (µF). All figures use the formulas from the free tool below.
 
-Free tool: https://theyieldgrid.com/capacitor-size-calculator/
+Free tool: [The Yield Grid](https://theyieldgrid.com/capacitor-size-calculator/)
 
 ## 1. Power-factor correction (kVAR to µF)
 
@@ -26,6 +26,4 @@ Worked example — auxiliary current 2.5 A at 230 V / 50 Hz:
 
 ## Try it
 
-Run your own values through the calculator for the exact figure:
-
-https://theyieldgrid.com/capacitor-size-calculator/
+Run your own values through the calculator for the exact figure.
